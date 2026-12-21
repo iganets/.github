@@ -1,3 +1,5 @@
+![IGAnets — Isogeometric analysis networks. A blue spline surface and control lattice flow through intertwined blue and purple ribbons into a layered neural network and a solution heatmap on a dark navy background.](banner.png)
+
 # IGAnets - Isogeometric analysis network
 
 IGAnets is a novel approach to combine the concept of deep operator learning with the mathematical framework of isogeometric analysis. For an overview of the different components visit https://iganets.github.io/
